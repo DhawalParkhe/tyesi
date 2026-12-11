@@ -1,0 +1,345 @@
+{
+  "users": {
+    "local-demo": {
+      "userId": "local-demo",
+      "name": "Demo Learner",
+      "email": "demo@edugraph.app",
+      "avatar": "",
+      "tier": "free",
+      "level": "developing",
+      "learningStyle": "stepwise",
+      "notifications": true,
+      "stats": {
+        "totalSolved": 23,
+        "correctCount": 14,
+        "accuracy": 61,
+        "streak": 1,
+        "todaysSolved": 13,
+        "lastActiveDate": "2026-12-11",
+        "weeklyGoal": 20,
+        "weeklyProgress": 17,
+        "solvedBySubject": {
+          "physics": 3,
+          "chemistry": 2,
+          "math": 4,
+          "biology": 2,
+          "computerScience": 12
+        },
+        "recentAccuracy": [
+          60,
+          68,
+          72,
+          70,
+          61,
+          74,
+          75
+        ]
+      },
+      "weakTopics": [
+        {
+          "topic": "Context-Free Grammars vs Regular Grammars",
+          "subject": "computerScience",
+          "attempts": 10,
+          "errors": 6,
+          "errorRate": 0.6,
+          "lastAttempt": "2026-12-11T07:28:53.921Z"
+        },
+        {
+          "topic": "Thermodynamics",
+          "subject": "physics",
+          "errorRate": 0.5,
+          "attempts": 4,
+          "errors": 2
+        },
+        {
+          "topic": "Integration",
+          "subject": "math",
+          "errorRate": 0.33,
+          "attempts": 6,
+          "errors": 2
+        }
+      ],
+      "masteredConcepts": [
+        "algebra",
+        "programming"
+      ],
+      "customKnowledgeNodes": [],
+      "recentQuestions": [
+        {
+          "id": "act_1796974133921",
+          "text": "Context-Free Grammars vs Regular Grammars Assessment",
+          "subject": "computerScience",
+          "topic": "Context-Free Grammars vs Regular Grammars",
+          "correct": false,
+          "score": "2/5",
+          "type": "exam",
+          "timestamp": "2026-12-11T07:28:53.921Z"
+        },
+        {
+          "id": "act_1796974133916",
+          "text": "Context-Free Grammars vs Regular Grammars Assessment",
+          "subject": "computerScience",
+          "topic": "Context-Free Grammars vs Regular Grammars",
+          "correct": false,
+          "score": "2/5",
+          "type": "exam",
+          "timestamp": "2026-12-11T07:28:53.916Z"
+        },
+        {
+          "id": "act_1796974092881",
+          "text": "Context Free Grammer vs Regular Grammer\n",
+          "subject": "computerScience",
+          "topic": "Context-Free Grammars vs Regular Grammars",
+          "correct": true,
+          "type": "solve",
+          "timestamp": "2026-12-11T07:28:12.881Z"
+        },
+        {
+          "id": "demo-1",
+          "text": "A Carnot engine operates between 500K and 300K. Find its efficiency.",
+          "subject": "physics",
+          "topic": "Thermodynamics",
+          "correct": true,
+          "type": "solve",
+          "timestamp": "2026-12-11T07:27:18.132Z"
+        }
+      ],
+      "lastLoginAt": "2026-12-11T07:27:18.132Z",
+      "updatedAt": "2026-12-11T07:28:53.921Z",
+      "createdAt": "2026-12-11T07:27:18.132Z"
+    },
+    "bYyQvomGGwOtne2nnPoA2c0jdRB3": {
+      "userId": "bYyQvomGGwOtne2nnPoA2c0jdRB3",
+      "name": "PARTH PATIL",
+      "email": "parth.patil241@vit.edu",
+      "avatar": "https://lh3.googleusercontent.com/a/ACg8ocIX6mmjD-Kf1kvyUoy_2g9c2qLNxtXEKyXT-LcMNt-rfgtLhw=s96-c",
+      "tier": "free",
+      "level": "beginner",
+      "learningStyle": "stepwise",
+      "notifications": true,
+      "stats": {
+        "totalSolved": 21,
+        "correctCount": 3,
+        "accuracy": 14,
+        "streak": 1,
+        "todaysSolved": 21,
+        "lastActiveDate": "2026-12-11",
+        "weeklyGoal": 20,
+        "weeklyProgress": 21,
+        "solvedBySubject": {
+          "physics": 0,
+          "chemistry": 0,
+          "math": 10,
+          "biology": 0,
+          "computerScience": 11
+        },
+        "recentAccuracy": [
+          0,
+          0,
+          0,
+          0,
+          14,
+          0,
+          0
+        ]
+      },
+      "weakTopics": [
+        {
+          "topic": "Regular Grammar vs Context-Free Grammar",
+          "subject": "computerScience",
+          "attempts": 10,
+          "errors": 10,
+          "errorRate": 1,
+          "lastAttempt": "2026-12-11T13:32:41.249Z"
+        },
+        {
+          "topic": "Mathematics Assessment",
+          "subject": "math",
+          "attempts": 10,
+          "errors": 8,
+          "errorRate": 0.8,
+          "lastAttempt": "2026-12-11T13:32:24.649Z"
+        }
+      ],
+      "masteredConcepts": [],
+      "customKnowledgeNodes": [
+        {
+          "id": "generated-basic-algebra",
+          "label": "Basic Algebra",
+          "domain": "Mathematics",
+          "level": "foundational",
+          "description": "Understanding variables, equations, and linear expressions.",
+          "prerequisites": []
+        },
+        {
+          "id": "generated-calculus-intro",
+          "label": "Calculus Introduction",
+          "domain": "Mathematics",
+          "level": "foundational",
+          "description": "Limits, derivatives, and integrals for continuous functions.",
+          "prerequisites": [
+            "generated-basic-algebra"
+          ]
+        },
+        {
+          "id": "generated-statistics-basics",
+          "label": "Statistics Basics",
+          "domain": "Statistics",
+          "level": "foundational",
+          "description": "Descriptive statistics, mean, variance, and data summarization.",
+          "prerequisites": [
+            "generated-basic-algebra"
+          ]
+        },
+        {
+          "id": "generated-probability-theory",
+          "label": "Probability Theory",
+          "domain": "Mathematics",
+          "level": "foundational",
+          "description": "Fundamental concepts of probability, distributions, and expectation.",
+          "prerequisites": []
+        },
+        {
+          "id": "generated-regression-intro",
+          "label": "Regression Analysis Introduction",
+          "domain": "Statistics",
+          "level": "intermediate",
+          "description": "Concepts of fitting models to data and evaluating fit.",
+          "prerequisites": [
+            "generated-statistics-basics",
+            "generated-probability-theory"
+          ]
+        },
+        {
+          "id": "generated-ordinary-least-squares",
+          "label": "Ordinary Least Squares (OLS)",
+          "domain": "Statistics",
+          "level": "intermediate",
+          "description": "Method to estimate linear regression coefficients by minimizing squared errors.",
+          "prerequisites": [
+            "linear-algebra",
+            "generated-calculus-intro",
+            "generated-regression-intro"
+          ]
+        },
+        {
+          "id": "generated-model-assumptions",
+          "label": "Linear Regression Assumptions",
+          "domain": "Statistics",
+          "level": "intermediate",
+          "description": "Assumptions about linearity, independence, homoscedasticity, and normality.",
+          "prerequisites": [
+            "generated-ordinary-least-squares"
+          ]
+        },
+        {
+          "id": "generated-model-evaluation",
+          "label": "Model Evaluation Metrics",
+          "domain": "Statistics",
+          "level": "intermediate",
+          "description": "R-squared, adjusted R-squared, MSE, and cross-validation.",
+          "prerequisites": [
+            "generated-ordinary-least-squares"
+          ]
+        },
+        {
+          "id": "generated-regularization-techniques",
+          "label": "Regularization Techniques",
+          "domain": "Machine Learning",
+          "level": "intermediate",
+          "description": "Ridge, Lasso, and Elastic Net to prevent overfitting.",
+          "prerequisites": [
+            "generated-ordinary-least-squares"
+          ]
+        },
+        {
+          "id": "generated-linear-regrssion-modelling",
+          "label": "Linear Regrssion Modelling",
+          "domain": "Statistics",
+          "level": "advanced",
+          "description": "Comprehensive process of building, validating, and interpreting linear regression models.",
+          "prerequisites": [
+            "generated-model-assumptions",
+            "generated-model-evaluation",
+            "generated-regularization-techniques"
+          ]
+        }
+      ],
+      "recentQuestions": [
+        {
+          "id": "act_1796995961249",
+          "text": "Regular Grammar vs Context-Free Grammar Assessment",
+          "subject": "computerScience",
+          "topic": "Regular Grammar vs Context-Free Grammar",
+          "correct": false,
+          "score": "0/5",
+          "type": "exam",
+          "timestamp": "2026-12-11T13:32:41.249Z"
+        },
+        {
+          "id": "act_1796995961242",
+          "text": "Regular Grammar vs Context-Free Grammar Assessment",
+          "subject": "computerScience",
+          "topic": "Regular Grammar vs Context-Free Grammar",
+          "correct": false,
+          "score": "0/5",
+          "type": "exam",
+          "timestamp": "2026-12-11T13:32:41.242Z"
+        },
+        {
+          "id": "act_1796995944649",
+          "text": "Mathematics Assessment",
+          "subject": "math",
+          "topic": "Mathematics Assessment",
+          "correct": false,
+          "score": "1/5",
+          "type": "exam",
+          "timestamp": "2026-12-11T13:32:24.649Z"
+        },
+        {
+          "id": "act_1796995944641",
+          "text": "Mathematics Assessment",
+          "subject": "math",
+          "topic": "Mathematics Assessment",
+          "correct": false,
+          "score": "1/5",
+          "type": "exam",
+          "timestamp": "2026-12-11T13:32:24.641Z"
+        },
+        {
+          "id": "act_1796995852634",
+          "text": "I wanted to learn and understand about context free grammer vs regular grammer",
+          "subject": "computerScience",
+          "topic": "Regular Grammar vs Context-Free Grammar",
+          "correct": true,
+          "type": "solve",
+          "timestamp": "2026-12-11T13:30:52.635Z"
+        }
+      ],
+      "lastLoginAt": "2026-12-11T16:11:07.488Z",
+      "updatedAt": "2026-12-11T16:11:07.488Z",
+      "createdAt": "2026-12-11T13:30:04.837Z"
+    }
+  },
+  "questions": [
+    {
+      "id": "q_1796995839615_qwcrn",
+      "userId": "bYyQvomGGwOtne2nnPoA2c0jdRB3",
+      "questionText": "I wanted to learn and understand about context free grammer vs regular grammer",
+      "subject": "computerScience",
+      "topic": "Regular Grammar vs Context-Free Grammar",
+      "isCorrect": true,
+      "timestamp": "2026-12-11T13:30:39.615Z"
+    },
+    {
+      "id": "q_1796974085773_a697a",
+      "userId": "local-demo",
+      "questionText": "Context Free Grammer vs Regular Grammer\n",
+      "subject": "computerScience",
+      "topic": "Context-Free Grammars vs Regular Grammars",
+      "isCorrect": true,
+      "timestamp": "2026-12-11T07:28:05.773Z"
+    }
+  ],
+  "documents": []
+}
